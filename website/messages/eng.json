@@ -843,12 +843,12 @@
           }
         ],
         "priceList": [
-          { "itemName": "ENROLLMENT", "itemPrice": "4,500.00 RSD" },
-          { "itemName": "YEAR RENEWAL", "itemPrice": "1,500.00 RSD" },
-          { "itemName": "EXAM", "itemPrice": "1,000.00 RSD" },
+          { "itemName": "ENROLLMENT", "itemPrice": "5,000.00 RSD" },
+          { "itemName": "YEAR RENEWAL", "itemPrice": "2,000.00 RSD" },
+          { "itemName": "EXAM", "itemPrice": "2,000.00 RSD" },
           {
             "itemName": "EXAM WITH WRITTEN ASSIGNMENT",
-            "itemPrice": "1,000.00 RSD"
+            "itemPrice": "2,000.00 RSD"
           },
           {
             "itemName": "EXAM WITH PRACTICAL EXERCISES",
@@ -856,14 +856,14 @@
           },
           {
             "itemName": "PRACTICAL TRAINING EXAM",
-            "itemPrice": "1,000.00 RSD"
+            "itemPrice": "2,000.00 RSD"
           },
           {
             "itemName": "CONSULTATIVE CLASS (GROUP UP TO 15 STUDENTS)",
-            "itemPrice": "250.00 RSD"
+            "itemPrice": "500.00 RSD"
           },
-          { "itemName": "FINAL EXAM", "itemPrice": "2,500.00 RSD" },
-          { "itemName": "GRADUATION EXAM", "itemPrice": "3,000.00 RSD" }
+          { "itemName": "FINAL EXAM", "itemPrice": "4,000.00 RSD" },
+          { "itemName": "GRADUATION EXAM", "itemPrice": "5,000.00 RSD" }
         ],
         "paymentMethod": {
           "title": "INVOICE FOR PART-TIME STUDENTS",

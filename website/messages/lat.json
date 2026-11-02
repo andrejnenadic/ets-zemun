@@ -840,24 +840,24 @@
           }
         ],
         "priceList": [
-          { "itemName": "UPIS GODINE", "itemPrice": "4.500,00 din." },
-          { "itemName": "OBNOVA GODINE", "itemPrice": "1.500,00 din." },
-          { "itemName": "ISPIT", "itemPrice": "1.000,00 din." },
+          { "itemName": "UPIS GODINE", "itemPrice": "5.000,00 din." },
+          { "itemName": "OBNOVA GODINE", "itemPrice": "2.000,00 din." },
+          { "itemName": "ISPIT", "itemPrice": "2.000,00 din." },
           {
             "itemName": "ISPIT SA PISMENIM ZADATKOM",
-            "itemPrice": "1.000,00 din."
+            "itemPrice": "2.000,00 din."
           },
-          { "itemName": "ISPIT SA VEŽBAMA", "itemPrice": "1.000,00 din." },
+          { "itemName": "ISPIT SA VEŽBAMA", "itemPrice": "2.000,00 din." },
           {
             "itemName": "ISPIT IZ PRAKTIČNE NASTAVE",
-            "itemPrice": "1.000,00 din."
+            "itemPrice": "2.000,00 din."
           },
           {
             "itemName": "ČAS KONSULTATIVNE NASTAVE(GRUPA DO 15 UČENIKA)",
-            "itemPrice": "250,00 din."
+            "itemPrice": "500,00 din."
           },
-          { "itemName": "ZAVRŠNI ISPIT", "itemPrice": "2.500,00 din." },
-          { "itemName": "MATURSKI ISPIT", "itemPrice": "3.000,00 din." }
+          { "itemName": "ZAVRŠNI ISPIT", "itemPrice": "4.000,00 din." },
+          { "itemName": "MATURSKI ISPIT", "itemPrice": "5.000,00 din." }
         ],
         "paymentMethod": {
           "title": "RAČUN ZA UPLATU ZA VANREDNE UČENIKE",
