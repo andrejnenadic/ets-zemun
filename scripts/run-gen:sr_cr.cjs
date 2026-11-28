@@ -8,9 +8,12 @@ function translateData(data) {
     return translate(data);
   } else if (Array.isArray(data)) {
     return data.map(translateData);
-  } else if (typeof data === "object") {
+  } else if (data !== null && typeof data === "object") {
     return Object.fromEntries(
-      Object.entries(data).map(([key, value]) => [key, translateData(value)])
+      Object.entries(data).map(([key, value]) => [
+        key,
+        key === "url" ? value : translateData(value),
+      ]),
     );
   }
   return data;

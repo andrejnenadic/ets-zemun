@@ -479,76 +479,148 @@
       }
     }
   },
-  "documents": {
-    "groups": [
-      {
-        "title": "Governing Bodies",
-        "documents": [
-          "Rules of Procedure for the Teachers' Council",
-          "Rules of Procedure for the School Board",
-          "Rules of Procedure for the Student Parliament",
-          "Rules of Procedure for the Parent Council"
-        ]
-      },
-      {
-        "title": "Behavior and Ethics",
-        "documents": [
-          "Code of Ethics",
-          "Code of Conduct for Students, Employees, Parents"
-        ]
-      },
-      {
-        "title": "Safety Protocols",
-        "documents": [
-          "Safety and Health at Work Regulations",
-          "Regulations on Measures, Methods, and Procedures for the Protection and Safety of Students during School Stay and all Activities Organized",
-          "Regulations on Video Surveillance"
-        ]
-      },
-      {
-        "title": "Financial Management",
-        "documents": [
-          "Bank Regulations",
-          "Regulations on the Organization of Budgetary Accounting",
-          "Regulations on the Organization and Systematization of Jobs at the Electrotechnical School \"Zemun\"",
-          "Annual Financial Report 2025 (GFI-2025-01832-1)"
-        ]
-      },
-      {
-        "title": "Employee Policy",
-        "documents": [
-          "Regulations on the Rights, Obligations, and Responsibilities of Employees",
-          "Work Regulations"
-        ]
-      },
-      {
-        "title": "Institutional Foundation",
-        "documents": ["Statute"]
-      },
-      {
-        "title": "Annual Plans",
-        "documents": [
-          "Annual Plan 2025/2026",
-          "Annex 1 2024/2025",
-          "Annex 2 2024/2025",
-          "Report on the realization of the Annual Plan for 2024/2025",
-          "Report on the work of the director 2024/2025",
-          "School Work Information 2024"
-        ]
-      },
-      {
-        "title": "Curricula and Programs",
-        "documents": [
-          "Electrotechnician of Information Technology",
-          "Computer Network Administrator",
-          "Electrotechnician of Computer Engineering",
-          "Electrotechnician of Automation",
-          "Electromechanic for Cooling and Thermal Devices",
-          "School Program 2026–2030"
-        ]
-      }
-    ]
-  },
+  "documents": [
+    {
+      "title": "Ministry of Education Regulations",
+      "accentColor": "#2B7A78",
+      "iconName": "book-open",
+      "documents": [
+        {
+          "title": "Law on the Fundamentals of the Education System",
+          "url": "/documents/propisi/zakon-o-osnovam-sistema-obrazovanja.rtf"
+        },
+        {
+          "title": "Law on Secondary Education",
+          "url": "/documents/propisi/zakon-o-srednjem-obrazovanju.rtf"
+        }
+      ]
+    },
+    {
+      "title": "School Information Guide",
+      "accentColor": "#3A86FF",
+      "iconName": "school",
+      "documents": [
+        {
+          "title": "Annual Work Plan",
+          "url": "/documents/informator-o-radu/godisnji-plan-rada.pdf"
+        },
+        {
+          "title": "School Information Guide",
+          "url": "/documents/informator-o-radu/informator-o-radu.pdf"
+        },
+        {
+          "title": "Principal's Work Report",
+          "url": "/documents/informator-o-radu/izvestaj-o-radu-direktora.docx"
+        },
+        {
+          "title": "Annual Work Plan Implementation Report",
+          "url": "/documents/informator-o-radu/izvestaj-o-realizaciji-godisnjeg-plana.pdf"
+        }
+      ]
+    },
+    {
+      "title": "General Legal Acts",
+      "accentColor": "#FF006E",
+      "iconName": "gavel",
+      "documents": [
+        {
+          "title": "Statute",
+          "url": "/documents/opsta-akta/statut.pdf"
+        },
+        {
+          "title": "Rules of Procedure of the Teachers' Council",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-nastavnickog-veca.docx"
+        },
+        {
+          "title": "Rules of Procedure of the Parents' Council",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-saveta-roditelja.docx"
+        },
+        {
+          "title": "Rules of Procedure of the School Board",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-skolskog-odbora.docx"
+        },
+        {
+          "title": "Rules of Procedure of the Student Parliament",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-ucenickog-parlamenta.docx"
+        },
+        {
+          "title": "Occupational Health and Safety Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-bezbednosti-i-zdravlja-na-radu.docx"
+        },
+        {
+          "title": "Student Protection Measures Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-merama-zastite-ucenika.docx"
+        },
+        {
+          "title": "Student Assessment Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-ocenjivanju.doc"
+        },
+        {
+          "title": "Budget Organization Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-budzeta.docx"
+        },
+        {
+          "title": "Examination Organization Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-ispita.pdf"
+        },
+        {
+          "title": "Job Position Organization Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-radnih-mesta.docx"
+        },
+        {
+          "title": "Student Rights and Responsibilities Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-pravima-obavezama-učenika.pdf"
+        },
+        {
+          "title": "Procedural Protocol Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+        },
+        {
+          "title": "Employment Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-radu.docx"
+        },
+        {
+          "title": "Regulations on Teachers' Educational Qualifications and Fields of Study",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+        },
+        {
+          "title": "Educational Qualifications and Fields of Study Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+        },
+        {
+          "title": "Video Surveillance Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-video-nadzoru.docx"
+        }
+      ]
+    },
+    {
+      "accentColor": "#FFBE0B",
+      "iconName": "file-text",
+      "title": "Curricula and Teaching Programs",
+      "documents": [
+        {
+          "title": "Computer Network Administrator",
+          "url": "/documents/planovi-nastave/administrator-računarskih-mreža.pdf"
+        },
+        {
+          "title": "Refrigeration and Thermal Equipment Electromechanic",
+          "url": "/documents/planovi-nastave/elektromehaničar-za-rashladne-i-termičke-uređaje.pdf"
+        },
+        {
+          "title": "Automation Engineering Technician",
+          "url": "/documents/planovi-nastave/elektrotehničar-automatike.pdf"
+        },
+        {
+          "title": "Information Technology Engineering Technician",
+          "url": "/documents/planovi-nastave/elektrotehničar-informacionih-tehnologija.pdf"
+        },
+        {
+          "title": "Computer Engineering Technician",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+        }
+      ]
+    }
+  ],
   "header": {
     "links": ["Home", "Educational Profiles", "Students", "Bell", "Documents"],
     "searchBarPlaceholder": "Search",

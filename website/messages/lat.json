@@ -476,76 +476,148 @@
       }
     }
   },
-  "documents": {
-    "groups": [
-      {
-        "title": "Organi upravljanja",
-        "documents": [
-          "Poslovnik o radu nastavničkog veća",
-          "Poslovnik o radu školskog odbora",
-          "Poslovnik o radu učeničkog parlamenta",
-          "Poslovnik o radu saveta roditelja"
-        ]
-      },
-      {
-        "title": "Ponašanje i etika",
-        "documents": [
-          "Etički kodeks",
-          "Pravila ponašanja učenika, zaposlenih, roditelja"
-        ]
-      },
-      {
-        "title": "Bezbednosni protokoli",
-        "documents": [
-          "Pravilnik o bezbednosti i zdravlju na radu",
-          "Pravilnik o merama, načinu i postupku zaštite i bezbednosti učenika za vreme boravka u školi i svih aktivnosti koje organizuje",
-          "Pravilnik o video nadzoru"
-        ]
-      },
-      {
-        "title": "Finansijski menadžment",
-        "documents": [
-          "Pravilnik o bankama",
-          "Pravilnik o organizaciji budžetskog računovodstva",
-          "Pravilnik o organizaciji i sistematizaciji radnih mesta u Elektrotehničkoj školi \"Zemun\"",
-          "Godišnji finansijski izveštaj 2025. (GFI-2025-01832-1)"
-        ]
-      },
-      {
-        "title": "Politika zaposlenih",
-        "documents": [
-          "Pravilnik o pravima, obavezama i odgovornostima zaposlenih",
-          "Pravilnik o radu"
-        ]
-      },
-      {
-        "title": "Institucionalna fondacija",
-        "documents": ["Statut"]
-      },
-      {
-        "title": "Godišnji planovi",
-        "documents": [
-          "Godišnji plan 2025/2026",
-          "Aneks 1 2024/2025",
-          "Aneks 2 2024/2025",
-          "Izveštaj o realizaciji GPR za 2024/2025",
-          "Izveštaj o radu direktora 2024/2025",
-          "Informator o radu Škole 2024"
-        ]
-      },
-      {
-        "title": "Nastavni planovi i programi",
-        "documents": [
-          "Elektrotehničar informacionih tehnologija",
-          "Administrator računarskih mreža",
-          "Elektrotehničar računara",
-          "Elektrotehničar automatike",
-          "Elektromehaničar za rashladne i termičke uređaje",
-          "Školski program 2026-2030"
-        ]
-      }
-    ]
-  },
+  "documents": [
+    {
+      "title": "Propisi ministarstva prosvete",
+      "accentColor": "#2B7A78",
+      "iconName": "book-open",
+      "documents": [
+        {
+          "title": "Zakon o osnovama sistema obrazovanja",
+          "url": "/documents/propisi/zakon-o-osnovam-sistema-obrazovanja.rtf"
+        },
+        {
+          "title": "Zakon o srednjem obrazovanju",
+          "url": "/documents/propisi/zakon-o-srednjem-obrazovanju.rtf"
+        }
+      ]
+    },
+    {
+      "title": "Informator o radu škole",
+      "accentColor": "#3A86FF",
+      "iconName": "school",
+      "documents": [
+        {
+          "title": "Godišnji plan rada",
+          "url": "/documents/informator-o-radu/godisnji-plan-rada.pdf"
+        },
+        {
+          "title": "Informator o radu",
+          "url": "/documents/informator-o-radu/informator-o-radu.pdf"
+        },
+        {
+          "title": "Izveštaj o radu direktora",
+          "url": "/documents/informator-o-radu/izvestaj-o-radu-direktora.docx"
+        },
+        {
+          "title": "Izveštaj o realizaciji godišnjeg plana",
+          "url": "/documents/informator-o-radu/izvestaj-o-realizaciji-godisnjeg-plana.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Opšta pravna akta",
+      "accentColor": "#FF006E",
+      "iconName": "gavel",
+      "documents": [
+        {
+          "title": "Statut",
+          "url": "/documents/opsta-akta/statut.pdf"
+        },
+        {
+          "title": "Poslovnik o radu Nastavničkog veća",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-nastavnickog-veca.docx"
+        },
+        {
+          "title": "Poslovnik o radu Saveta roditelja",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-saveta-roditelja.docx"
+        },
+        {
+          "title": "Poslovnik o radu Školskog odbora",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-skolskog-odbora.docx"
+        },
+        {
+          "title": "Poslovnik o radu Učeničkog parlamenta",
+          "url": "/documents/opsta-akta/poslovnik-o-radu-ucenickog-parlamenta.docx"
+        },
+        {
+          "title": "Pravilnik o bezbednosti i zdravlju na radu",
+          "url": "/documents/opsta-akta/pravilnik-o-bezbednosti-i-zdravlja-na-radu.docx"
+        },
+        {
+          "title": "Pravilnik o merama zaštite učenika",
+          "url": "/documents/opsta-akta/pravilnik-o-merama-zastite-ucenika.docx"
+        },
+        {
+          "title": "Pravilnik o ocenjivanju",
+          "url": "/documents/opsta-akta/pravilnik-o-ocenjivanju.doc"
+        },
+        {
+          "title": "Pravilnik o organizaciji budžeta",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-budzeta.docx"
+        },
+        {
+          "title": "Pravilnik o organizaciji ispita",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-ispita.pdf"
+        },
+        {
+          "title": "Pravilnik o organizaciji radnih mesta",
+          "url": "/documents/opsta-akta/pravilnik-o-organizaciji-radnih-mesta.docx"
+        },
+        {
+          "title": "Pravilnik o pravima i obavezama učenika",
+          "url": "/documents/opsta-akta/pravilnik-o-pravima-obavezama-učenika.pdf"
+        },
+        {
+          "title": "Pravilnik o protokolu postupanja",
+          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+        },
+        {
+          "title": "Pravilnik o radu",
+          "url": "/documents/opsta-akta/pravilnik-o-radu.docx"
+        },
+        {
+          "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+        },
+        {
+          "title": "Pravilnik o stepenu i vrsti obrazovanja",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+        },
+        {
+          "title": "Pravilnik o video-nadzoru",
+          "url": "/documents/opsta-akta/pravilnik-o-video-nadzoru.docx"
+        }
+      ]
+    },
+    {
+      "accentColor": "#FFBE0B",
+      "iconName": "file-text",
+      "title": "Nastavni planovi i programi",
+      "documents": [
+        {
+          "title": "Administrator računarskih mreža",
+          "url": "/documents/planovi-nastave/administrator-računarskih-mreža.pdf"
+        },
+        {
+          "title": "Elektromehaničar za rashladne i termičke uređaje",
+          "url": "/documents/planovi-nastave/elektromehaničar-za-rashladne-i-termičke-uređaje.pdf"
+        },
+        {
+          "title": "Elektrotehničar automatike",
+          "url": "/documents/planovi-nastave/elektrotehničar-automatike.pdf"
+        },
+        {
+          "title": "Elektrotehničar informacionih tehnologija",
+          "url": "/documents/planovi-nastave/elektrotehničar-informacionih-tehnologija.pdf"
+        },
+        {
+          "title": "Elektrotehničar računara",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+        }
+      ]
+    }
+  ],
   "header": {
     "links": ["Početna", "Obrazovni profili", "Učenici", "Zvono", "Dokumenta"],
     "searchBarPlaceholder": "Pretraži",
