@@ -489,6 +489,18 @@
         {
           "title": "Zakon o srednjem obrazovanju",
           "url": "/documents/propisi/zakon-o-srednjem-obrazovanju.rtf"
+        },
+        {
+          "title": "Pravilnik o protokolu postupanja",
+          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+        },
+        {
+          "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika opšte obrazovnih predmeta",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+        },
+        {
+          "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika stručnih predmeta iz oblasti elektrotehnike",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
         }
       ]
     },
@@ -569,20 +581,8 @@
           "url": "/documents/opsta-akta/pravilnik-o-pravima-obavezama-učenika.pdf"
         },
         {
-          "title": "Pravilnik o protokolu postupanja",
-          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
-        },
-        {
           "title": "Pravilnik o radu",
           "url": "/documents/opsta-akta/pravilnik-o-radu.docx"
-        },
-        {
-          "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
-        },
-        {
-          "title": "Pravilnik o stepenu i vrsti obrazovanja",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
         },
         {
           "title": "Pravilnik o video-nadzoru",
@@ -614,6 +614,17 @@
         {
           "title": "Elektrotehničar računara",
           "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Savet roditelja",
+      "accentColor": "#FB5607",
+      "iconName": "users",
+      "documents": [
+        {
+          "title": "Spisak saveta roditelja",
+          "url": "/documents/savet-roditelja/savet-roditelja.doc"
         }
       ]
     }

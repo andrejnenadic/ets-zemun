@@ -492,6 +492,18 @@
         {
           "title": "Law on Secondary Education",
           "url": "/documents/propisi/zakon-o-srednjem-obrazovanju.rtf"
+        },
+        {
+          "title": "Procedural Protocol Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+        },
+        {
+          "title": "Regulations on Teachers' Educational Qualifications and Fields of Study",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+        },
+        {
+          "title": "Educational Qualifications and Fields of Study Regulations",
+          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
         }
       ]
     },
@@ -572,20 +584,8 @@
           "url": "/documents/opsta-akta/pravilnik-o-pravima-obavezama-učenika.pdf"
         },
         {
-          "title": "Procedural Protocol Regulations",
-          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
-        },
-        {
           "title": "Employment Regulations",
           "url": "/documents/opsta-akta/pravilnik-o-radu.docx"
-        },
-        {
-          "title": "Regulations on Teachers' Educational Qualifications and Fields of Study",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
-        },
-        {
-          "title": "Educational Qualifications and Fields of Study Regulations",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
         },
         {
           "title": "Video Surveillance Regulations",
@@ -617,6 +617,17 @@
         {
           "title": "Computer Engineering Technician",
           "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Parent Council",
+      "accentColor": "#FB5607",
+      "iconName": "users",
+      "documents": [
+        {
+          "title": "Parent Council List",
+          "url": "/documents/savet-roditelja/savet-roditelja.doc"
         }
       ]
     }
