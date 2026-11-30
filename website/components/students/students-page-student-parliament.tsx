@@ -36,8 +36,8 @@ export default function StudentsPageStudentParliament() {
               {gradeData.classes.map((classData) => (
                 <tr key={classData.className}>
                   <td>{classData.className}</td>
-                  <td>{classData.students[0]}</td>
-                  <td>{classData.students[1]}</td>
+                  <td>{classData.students[0] ?? "-"}</td>
+                  <td>{classData.students[1] ?? "-"}</td>
                 </tr>
               ))}
             </tbody>

@@ -12,7 +12,9 @@ function translateData(data) {
     return Object.fromEntries(
       Object.entries(data).map(([key, value]) => [
         key,
-        key === "url" ? value : translateData(value),
+        key === "url" || key === "accentColor" || key === "iconName"
+          ? value
+          : translateData(value),
       ]),
     );
   }

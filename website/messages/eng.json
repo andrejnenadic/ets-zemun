@@ -619,17 +619,6 @@
           "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
         }
       ]
-    },
-    {
-      "title": "Parent Council",
-      "accentColor": "#FB5607",
-      "iconName": "users",
-      "documents": [
-        {
-          "title": "Parent Council List",
-          "url": "/documents/savet-roditelja/savet-roditelja.doc"
-        }
-      ]
     }
   ],
   "header": {
@@ -694,146 +683,158 @@
         "headers": ["Grade", "Student 1", "Student 2"],
         "data": [
           {
-            "grade": "FIRST GRADE",
+            "grade": "PRVI RAZRED",
             "classes": [
               {
                 "className": "1/1",
-                "students": ["Miloš Subotić", "Ognjen Čodanović"]
+                "students": ["Nikolina Perazić", "Nikola Ristevski"]
               },
               {
                 "className": "1/2",
-                "students": ["Jovana Đerić", "Lazar Lotina"]
+                "students": ["Konstantin Zekić"]
               },
               {
                 "className": "1/3",
-                "students": ["Ognjen Žižović", "Ognjen Tairovski"]
+                "students": ["Uroš Bratić", "Nikola Podovac"]
               },
               {
                 "className": "1/4",
-                "students": [
-                  "Anastasija Stanojković",
-                  "Vitomir Vlada Mihajlović"
-                ]
+                "students": ["Simić Aleksa", "Obradović Strahinja"]
               },
               {
                 "className": "1/5",
-                "students": ["Aleksandra Jovičić", "Milica Popović"]
+                "students": ["Bogdan Milenković"]
               },
               {
                 "className": "1/6",
-                "students": ["Luka Jeremić", "Stefan Marković"]
+                "students": ["Damjan Rakočević"]
               },
               {
                 "className": "1/7",
-                "students": ["Mateja Janković", "Filip Milutinović"]
+                "students": ["Luka Djapić"]
               },
-              { "className": "1/8", "students": ["Davor Aliti", "Uroš Perić"] }
+              {
+                "className": "1/8",
+                "students": ["Uroš Birmančević"]
+              },
+              {
+                "className": "1/9",
+                "students": ["Igor Djokic", "Lazar Karajovic"]
+              }
             ]
           },
           {
-            "grade": "SECOND GRADE",
+            "grade": "DRUGI RAZRED",
             "classes": [
               {
                 "className": "2/1",
-                "students": ["Anđela Cvejtić", "Ana Simonović"]
+                "students": ["Andrej Dzepina"]
               },
               {
                 "className": "2/2",
-                "students": ["Aleksandra Ćuksanovski", "Filip Kovačević"]
+                "students": ["Petar Petrović"]
               },
               {
                 "className": "2/3",
-                "students": ["Novak Sekulić", "Vuk Spasić"]
+                "students": ["Teodora Djurić", "Nina Jokić"]
               },
               {
                 "className": "2/4",
-                "students": ["Vukašin Prokić", "Marko Karaica"]
+                "students": ["Mihailo Šijaković", "Ognjen Milenković"]
               },
               {
                 "className": "2/5",
-                "students": ["Branko Dinić", "Aleksa Andželić"]
+                "students": ["Ema Špaleta"]
               },
               {
                 "className": "2/6",
-                "students": ["Jelena Simić", "Jovan Čolić"]
+                "students": ["Luka Micunovic", "Vukasin Vukajlivic"]
               },
               {
                 "className": "2/7",
-                "students": ["Andrijana Đureković", "Mirko Čikara"]
+                "students": ["Staša Konjevoda", "Milos Milovanović"]
               },
               {
                 "className": "2/8",
-                "students": ["Stefan Ivanović", "Zoran Stefanović"]
+                "students": ["Kalen Vasilije", "Begovic David"]
+              },
+              {
+                "className": "2/9",
+                "students": ["Aleksa Mojicevic", "Luka Urosevic"]
               }
             ]
           },
           {
-            "grade": "THIRD GRADE",
+            "grade": "TREĆI RAZRED",
             "classes": [
               {
                 "className": "3/1",
-                "students": ["Olivera Glišić", "Tamara Žujić"]
+                "students": ["Danica Pruginić", "Andreja Opačić"]
               },
               {
                 "className": "3/2",
-                "students": ["Nikola Arsić", "Lazar Živanović"]
+                "students": ["Đorđe Panjković"]
               },
               {
                 "className": "3/3",
-                "students": ["Mateja Marković", "Veljko Živanović"]
+                "students": ["Jelisaveta Popović", "Bojan Ivanović"]
               },
               {
                 "className": "3/4",
-                "students": ["Milica Ćetković", "Teodora Džekić"]
+                "students": ["Mila Vazic", "Nadja Maksimovic"]
               },
               {
                 "className": "3/5",
-                "students": ["Lazar Puzović", "Andrej Lukić"]
+                "students": ["Sofija Djurišić", "Lena Kolašinac"]
               },
               {
                 "className": "3/6",
-                "students": ["Viktor Bogdanović Abazi", "Nikola Radosavljević"]
+                "students": ["Emilija Ilić ", "David Živković"]
               },
               {
                 "className": "3/7",
-                "students": ["Sava Lukić", "David Somonji"]
+                "students": []
               },
               {
                 "className": "3/8",
-                "students": ["Strahinja Jovanović", "Vanja Stanić"]
+                "students": ["Andrija Bojic"]
+              },
+              {
+                "className": "3/9",
+                "students": ["Aleksa Milesevic", "David Subosic"]
               }
             ]
           },
           {
-            "grade": "FOURTH GRADE",
+            "grade": "ČETVRTI RAZRED",
             "classes": [
               {
                 "className": "4/1",
-                "students": ["Uroš Nikolić", "Nikola Štrk"]
+                "students": ["Kristijan Cugal", "David Stegnjaic"]
               },
               {
                 "className": "4/2",
-                "students": ["Jovan Bogdanović", "Ivana Jeina"]
+                "students": ["Jovana Djeric", "Bogdan Milosavljevic"]
               },
               {
                 "className": "4/3",
-                "students": ["Anđela Dimitrijević", "Nikolija Sofornijević"]
+                "students": ["Jovan Stojnović", "Damjan Vojnović"]
               },
               {
                 "className": "4/4",
-                "students": ["Teodora Malešić", "David Mihajlica"]
+                "students": ["Vlada Mihajlović", "Pavle Karajlović"]
               },
               {
                 "className": "4/5",
-                "students": ["Uroš Mićunović", "Aleksa Ob teković"]
+                "students": ["Strahinja Rašović"]
               },
               {
                 "className": "4/6",
-                "students": ["Veljki Grujičić", "Aleksandar Milošević"]
+                "students": ["Jeremic Luka", "Nikola Macura"]
               },
               {
                 "className": "4/7",
-                "students": ["Mateja Đukić", "Nina Ristić"]
+                "students": ["Andrej Jokić", "Aleksa Marković"]
               }
             ]
           }
@@ -846,52 +847,55 @@
           {
             "grade": "FIRST GRADE",
             "classes": [
-              { "className": "I1", "parent": "Ćosović Dragana" },
-              { "className": "I2", "parent": "Dalibor Samardžić" },
-              { "className": "I3", "parent": "Bajkić Dušan" },
-              { "className": "I4", "parent": "Zoran Branković" },
-              { "className": "I5", "parent": "Vladimir Rašović" },
-              { "className": "I6", "parent": "Vesna Vuković" },
-              { "className": "I7", "parent": "Neda Milanović" },
-              { "className": "I8", "parent": "Stefanović Zlatko" }
+              { "className": "1/1", "parent": "Mirjana Mladenović" },
+              { "className": "1/2", "parent": "Dragana Tozić" },
+              { "className": "1/3", "parent": "Sanja Balaban " },
+              { "className": "1/4", "parent": "Lerida Mandić" },
+              { "className": "1/5", "parent": "Valentina Marjanović" },
+              { "className": "1/6", "parent": "Danijela Avramović" },
+              { "className": "1/7", "parent": "Ana Ristevski " },
+              { "className": "1/8", "parent": "Olga Torlakjan" },
+              { "className": "1/9", "parent": "Lazar Gavrilović" }
             ]
           },
           {
             "grade": "SECOND GRADE",
             "classes": [
-              { "className": "II1", "parent": "Marunić Zorica" },
-              { "className": "II2", "parent": "Siniša Bazina" },
-              { "className": "II3", "parent": "Goran Radović" },
-              { "className": "II4", "parent": "Dejan Dragović" },
-              { "className": "II5", "parent": "Olja Lazarac" },
-              { "className": "II6", "parent": "Goran Živanović" },
-              { "className": "II7", "parent": "Mitrović Aleksandar" },
-              { "className": "II8", "parent": "Blagojević Dragi" }
+              { "className": "2/1", "parent": "Ljiljana Mihajlović" },
+              { "className": "2/2", "parent": "Zorica Kaljević" },
+              { "className": "2/3", "parent": "Marija Petković" },
+              { "className": "2/4", "parent": "Ivana Milenković " },
+              { "className": "2/5", "parent": "Nenad Cvetković" },
+              { "className": "2/6", "parent": "Milana Adamović" },
+              { "className": "2/7", "parent": "Danilka Milošević " },
+              { "className": "2/8", "parent": "Ivica Dejanović" },
+              { "className": "2/9", "parent": "Miloš Dmijović" }
             ]
           },
           {
             "grade": "THIRD GRADE",
             "classes": [
-              { "className": "III1", "parent": "Bekrić Ljubica" },
-              { "className": "III2", "parent": "Milena Lužija" },
-              { "className": "III3", "parent": "Tatjana Ivanović" },
-              { "className": "III4", "parent": "Dinić Nenad" },
-              { "className": "III5", "parent": "Branko Ivošević" },
-              { "className": "III6", "parent": "Bajunović Ivana" },
-              { "className": "III7", "parent": "Jasmina Manigodić" },
-              { "className": "III8", "parent": "Spasić Dragan" }
+              { "className": "3/1", "parent": "Stanimirović Đorđe" },
+              { "className": "3/2", "parent": "Vera Dobrić" },
+              { "className": "3/3", "parent": "Gordana Bosnić" },
+              { "className": "3/4", "parent": "Goran Kovačić" },
+              { "className": "3/5", "parent": "Tijana Đurović" },
+              { "className": "3/6", "parent": "Željko Ilić" },
+              { "className": "3/7", "parent": "Maja Račić" },
+              { "className": "3/8", "parent": "Olivera Radović Margitić" },
+              { "className": "3/9", "parent": "Branislav Virijević" }
             ]
           },
           {
             "grade": "FOURTH GRADE",
             "classes": [
-              { "className": "IV1", "parent": "Mihajlović Aleksandar" },
-              { "className": "IV2", "parent": "Jeina Mirjana" },
-              { "className": "IV3", "parent": "Dimitrijević Ljiljana" },
-              { "className": "IV4", "parent": "Galić Biljana" },
-              { "className": "IV5", "parent": "Andreja Crnogorac" },
-              { "className": "IV6", "parent": "Andrijana Perić Đurđević" },
-              { "className": "IV7", "parent": "Stuparušić Marija" }
+              { "className": "4/1", "parent": "Katarina Čugalj" },
+              { "className": "4/2", "parent": "Jelena Škarić" },
+              { "className": "4/3", "parent": "Dalibor Stojanović" },
+              { "className": "4/4", "parent": "Zoran Branković" },
+              { "className": "4/5", "parent": "Vladimir Rašović" },
+              { "className": "4/6", "parent": "Zlatko Stevanović" },
+              { "className": "4/7", "parent": "Branka Marković" }
             ]
           }
         ]
