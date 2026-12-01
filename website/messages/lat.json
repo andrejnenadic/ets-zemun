@@ -596,24 +596,48 @@
       "title": "Nastavni planovi i programi",
       "documents": [
         {
-          "title": "Administrator računarskih mreža",
-          "url": "/documents/planovi-nastave/administrator-računarskih-mreža.pdf"
+          "title": "Elektrotehničar računara opšte obrazovni predmeti",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Elektromehaničar za rashladne i termičke uređaje",
-          "url": "/documents/planovi-nastave/elektromehaničar-za-rashladne-i-termičke-uređaje.pdf"
+          "title": "Elektrotehničar računara stručni predmeti",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara-strucni-predmeti.pdf"
+        },
+
+        {
+          "title": "Serviser za rashladne i termičke uređaje opšte obrazovni predmeti",
+          "url": "/documents/planovi-nastave/serviser-tir-uredjaja-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Elektrotehničar automatike",
-          "url": "/documents/planovi-nastave/elektrotehničar-automatike.pdf"
+          "title": "Serviser za rashladne i termičke uređaje stručni predmeti",
+          "url": "/documents/planovi-nastave/serviser-tir-uredjaja-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Tehničar elektronike i automatike opšte obrazovni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-elektronike-i-automatike-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Elektrotehničar informacionih tehnologija",
-          "url": "/documents/planovi-nastave/elektrotehničar-informacionih-tehnologija.pdf"
+          "title": "Tehničar elektronike i automatike stručni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-elektronike-i-automatike-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Tehničar informacionih tehnologija opšte obrazovni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-informacionih-tehnologija-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Elektrotehničar računara",
-          "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+          "title": "Tehničar informacionih tehnologija stručni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-informacionih-tehnologija-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Tehničar za administriranje računarskih mreža opšte obrazovni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-za-administriranje-računarskih-mreža-opšte-obrazovni.pdf"
+        },
+        {
+          "title": "Tehničar za administriranje računarskih mreža stručni predmeti",
+          "url": "/documents/planovi-nastave/tehničar-za-administriranje-računarskih-mreža-stručni-predmeti.pdf"
         }
       ]
     }

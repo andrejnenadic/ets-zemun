@@ -596,27 +596,51 @@
     {
       "accentColor": "#FFBE0B",
       "iconName": "file-text",
-      "title": "Curricula and Teaching Programs",
+      "title": "Curricula and Study Programs",
       "documents": [
         {
-          "title": "Computer Network Administrator",
-          "url": "/documents/planovi-nastave/administrator-računarskih-mreža.pdf"
+          "title": "Computer Engineering Technician General Education Subjects",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Refrigeration and Thermal Equipment Electromechanic",
-          "url": "/documents/planovi-nastave/elektromehaničar-za-rashladne-i-termičke-uređaje.pdf"
+          "title": "Computer Engineering Technician Vocational Subjects",
+          "url": "/documents/planovi-nastave/elektrotehničar-računara-strucni-predmeti.pdf"
+        },
+
+        {
+          "title": "Refrigeration and Thermal Equipment Service Technician General Education Subjects",
+          "url": "/documents/planovi-nastave/serviser-tir-uredjaja-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Automation Engineering Technician",
-          "url": "/documents/planovi-nastave/elektrotehničar-automatike.pdf"
+          "title": "Refrigeration and Thermal Equipment Service Technician Vocational Subjects",
+          "url": "/documents/planovi-nastave/serviser-tir-uredjaja-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Electronics and Automation Technician General Education Subjects",
+          "url": "/documents/planovi-nastave/tehničar-elektronike-i-automatike-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Information Technology Engineering Technician",
-          "url": "/documents/planovi-nastave/elektrotehničar-informacionih-tehnologija.pdf"
+          "title": "Electronics and Automation Technician Vocational Subjects",
+          "url": "/documents/planovi-nastave/tehničar-elektronike-i-automatike-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Information Technology Technician General Education Subjects",
+          "url": "/documents/planovi-nastave/tehničar-informacionih-tehnologija-opšte-obrazovni-predmeti.pdf"
         },
         {
-          "title": "Computer Engineering Technician",
-          "url": "/documents/planovi-nastave/elektrotehničar-računara.pdf"
+          "title": "Information Technology Technician Vocational Subjects",
+          "url": "/documents/planovi-nastave/tehničar-informacionih-tehnologija-stručni-predmeti.pdf"
+        },
+
+        {
+          "title": "Computer Network Administration Technician General Education Subjects",
+          "url": "/documents/planovi-nastave/tehničar-za-administriranje-računarskih-mreža-opšte-obrazovni.pdf"
+        },
+        {
+          "title": "Computer Network Administration Technician Vocational Subjects",
+          "url": "/documents/planovi-nastave/tehničar-za-administriranje-računarskih-mreža-stručni-predmeti.pdf"
         }
       ]
     }
