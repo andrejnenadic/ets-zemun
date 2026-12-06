@@ -492,15 +492,23 @@
         },
         {
           "title": "Pravilnik o protokolu postupanja",
-          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+          "url": "/documents/propisi/pravilnik-o-protokolu-postupanju.doc"
         },
         {
           "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika opšte obrazovnih predmeta",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+          "url": "/documents/propisi/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
         },
         {
           "title": "Pravilnik o stepenu i vrsti obrazovanja nastavnika stručnih predmeta iz oblasti elektrotehnike",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+          "url": "/documents/propisi/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+        },
+        {
+          "title": "Protokol o Dijabetesu",
+          "url": "/documents/propisi/protokol-o-dijabetesu.pdf"
+        },
+        {
+          "title": "Uputstvo za pedagoški rad odeljenjskog starešine",
+          "url": "/documents/propisi/uputstvo-za-pedagoski-rad-odeljenskog-staresine.pdf"
         }
       ]
     },
@@ -587,6 +595,10 @@
         {
           "title": "Pravilnik o video-nadzoru",
           "url": "/documents/opsta-akta/pravilnik-o-video-nadzoru.docx"
+        },
+        {
+          "title": "Pravilnik o obavljanju društveno-korisnog, odnosno humanitarnog rada",
+          "url": "/documents/opsta-akta/pravilnik-o-obavljanju-humanitarnog-rada.docx"
         }
       ]
     },
@@ -988,10 +1000,10 @@
       "ppService": {
         "title": "Psihološko-pedagoška (PP) služba",
         "description": [
-          "Naš PP tim čine školski psiholog",
-          "Ivana Maćešić",
+          "Naš pedagoško-psihološki tim čine školski psiholog",
+          "Vladimir Miletić",
           "i školski pedagog",
-          "Anđela Mijović.",
+          "Anđela Mijović.",
           "Naš zadatak je da pružamo pomoć i podršku učenicima, roditeljima i nastavnicima. Pratimo i usmeravamo razvoj naših đaka i nudimo pomoć u sagledavanju problema i nalaženju rešenja."
         ],
         "reachOut": "Evo nekih situacija u kojima nam se možete obratiti:",
@@ -1048,6 +1060,16 @@
           "Ukoliko trpiš vršnjačko nasilje, ili neko iz tvoje okoline, prijavi ga odeljenjskom starešini, PP službi ili Timu za zaštitu učenika i, naravno, svojim roditeljima.",
           "U našoj školi postoji Tim za zaštitu učenika od diskriminacije, nasilja, zlostavljanja i zanemarivanja. Od nastavnika koji čine ovaj tim u svakom trenutku u školi možete dobiti savet i uput šta da uradite ukoliko trpite nasilje ili ste svedok nasilja.",
           "Prijava nasilja PDF"
+        ],
+        "flyers": [
+          {
+            "title": "Prevencija nasilja",
+            "url": "/images/students/prevencija-nasilja.png"
+          },
+          {
+            "title": "Oblici nasilja",
+            "url": "/images/students/oblici-nasilja.png"
+          }
         ],
         "sos": {
           "title": "SOS telefoni",

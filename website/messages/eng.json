@@ -495,15 +495,23 @@
         },
         {
           "title": "Procedural Protocol Regulations",
-          "url": "/documents/opsta-akta/pravilnik-o-protokolu-postupanju.doc"
+          "url": "/documents/propisi/pravilnik-o-protokolu-postupanju.doc"
         },
         {
           "title": "Regulations on Teachers' Educational Qualifications and Fields of Study",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
+          "url": "/documents/propisi/pravilnik-o-stepenu-i-vrsti-obrazovanja-nastavnika.rtf"
         },
         {
           "title": "Educational Qualifications and Fields of Study Regulations",
-          "url": "/documents/opsta-akta/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+          "url": "/documents/propisi/pravilnik-o-stepenu-i-vrsti-obrazovanja.rtf"
+        },
+        {
+          "title": "Diabetes Protocol",
+          "url": "/documents/propisi/protokol-o-dijabetesu.pdf"
+        },
+        {
+          "title": "Guidelines for the Pedagogical Work of the Class Teacher",
+          "url": "/documents/propisi/uputstvo-za-pedagoski-rad-odeljenskog-staresine.pdf"
         }
       ]
     },
@@ -590,6 +598,10 @@
         {
           "title": "Video Surveillance Regulations",
           "url": "/documents/opsta-akta/pravilnik-o-video-nadzoru.docx"
+        },
+        {
+          "title": "Rulebook on the Performance of Socially Beneficial or Humanitarian Work",
+          "url": "/documents/opsta-akta/pravilnik-o-obavljanju-humanitarnog-rada.docx"
         }
       ]
     },
@@ -994,8 +1006,8 @@
       "ppService": {
         "title": "Psychological-Pedagogical (PP) Service",
         "description": [
-          "Our PP team consists of school psychologists",
-          "Ivana Maćešić",
+          "Our pedagogical-psychological team consists of school psychologists",
+          "Vladimir Miletić",
           "and school pedagogues",
           "Anđela Mijović.",
           "Our task is to provide support and assistance to students, parents and teachers. We follow and guide the development of our students and provide help in recognizing problems and finding solutions."

@@ -1,5 +1,7 @@
 import Icon from "@/components/icon/icon";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
+import { Fragment } from "react/jsx-runtime";
 
 export default function StudentsPageAntiBullying() {
   const t = useTranslations();
@@ -21,6 +23,21 @@ export default function StudentsPageAntiBullying() {
           <Icon name="arrow-right" />
         </a>
       </div>
+
+      {t
+        .raw("students.sections.bullying.flyers")
+        .map((flyer: { title: string; url: string }) => (
+          <Fragment key={flyer.title}>
+            <h2 className="anti-bullying-flyer-title">{flyer.title}</h2>
+            <Image
+              className="anti-bullying-flyer-image"
+              width={600}
+              height={1000}
+              src={flyer.url}
+              alt={flyer.title}
+            />
+          </Fragment>
+        ))}
 
       <h2>{t("students.sections.bullying.sos.title")}</h2>
       <ul>
