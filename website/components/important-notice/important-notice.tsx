@@ -5,32 +5,30 @@ function ImportantNotice() {
     <section className="important-notice">
       <div className="important-notice-announcement">
         <div>
-          <h1>OBAVEŠTENJE</h1>
+          <h1>VAŽNO OBAVEŠTENJE</h1>
           <center>
             <p>
               Poštovani učenici i roditelji,
-              Školska 2026/2027. godina počinje u utorak 1. septembra 2026. godine.
+              nastava u <strong>ponedeljak, 7. decembra</strong> i{" "}
+              <strong>utorak, 8. decembra 2026.</strong> godine odvijaće se{" "}
+              <strong>ONLINE</strong>.
             </p>
           </center>
         </div>
 
         <div>
-          <h2>Raspored smena:</h2>
+          <h2>Vanredni ispiti:</h2>
           <ul>
             <li>
-              Prvi i treći razred: <strong>pre podne</strong>
+              Vanredni ispiti zakazani za 07.12. i 08.12. su{" "}
+              <strong>ODLOŽENI</strong>.
             </li>
             <li>
-              Drugi i četvrti razred: <strong>poslepodne</strong>
+              Novi termini biće <strong>naknadno objavljeni</strong> na sajtu
+              škole.
             </li>
           </ul>
         </div>
-
-        <p>Prijem, prozivka i upoznavanje prvaka sa odeljenjskim starešinama biće od 7:30 časova u dvorištu škole. Prva dva časa svi učenici će imati sa svojim odeljenjskim starešinama, a od 3. časa prema rasporedu časova.</p>
-
-        <p>Budućim prvacima i ostalim učenicima Elektrotehničke škole Zemun želimo srećan početak školske godine i mnogo uspeha u učenju!</p>
-
-        <p>Kolektiv i direktor Elektrotehničke škole Zemun!</p>
       </div>
     </section>
   );
